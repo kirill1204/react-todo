@@ -1,0 +1,19 @@
+{
+    "notes"          : "Notes"     ,
+    "allNotes"       : "All Notes" ,
+    "noNotes"        : "No notes..",
+    "list"           : "List"      ,
+    "grid"           : "Grid"      ,
+    "edit"           : "Edit"      ,
+    "editNote"       : "Edit note" ,
+    "edited"         : "Edited"    ,
+    "delete"         : "Delete"    ,
+    "add"            : "Add"       ,
+    "addNote"        : "Add note"  ,
+    "cancel"         : "Cancel"    ,
+    "search"         : "Search..." ,
+    "alert"          : "You need to enter at least 2 characters in each field",
+    "deleteNoteText" : "Are you sure you want to delete?",
+    "deleted"        : "Note deleted"
+     
+}   
