@@ -17,9 +17,6 @@ const Delete = ({ currentNote, deleteNoteHandler, setIsDelete }) => {
             onClick={() => {
                 deleteNoteHandler(currentNote.id)
                 setIsDelete(false)
-                setTimeout(() => {
-                    alert(t("deleted"))
-                }, 500);
             }}
             >
                 {t("delete")}

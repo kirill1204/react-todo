@@ -66,7 +66,7 @@ input {
 }
 
 .notes {
-    margin-top: 30px;
+    margin-top: 10px;
 
     &__top {
         display: flex;
@@ -117,14 +117,18 @@ input {
         background: rgba(103, 80, 164, 0.05);
         padding: 16px;
         position: relative;
+        min-width: 0;
 
         &-info {
             display: flex;
             flex-direction: column;
-
+            gap: 8px;
+            min-width: 0;
             &.active {
                 flex-direction: row;
                 justify-content: space-between;
+                align-items: flex-start;
+                gap: 16px;
             }
         }
 
@@ -141,6 +145,9 @@ input {
             line-height: 150%;
             letter-spacing: 0.01em;
             color: #1c1b1f;
+            min-width: 0;
+            overflow-wrap: anywhere;
+            word-break: break-word;
         }
 
         &-date {
@@ -149,6 +156,8 @@ input {
             line-height: 143%;
             letter-spacing: 0.02em;
             color: #cac4d0;
+            color: #cac4d0;
+            flex-shrink: 0;
         }
 
         &-text {
@@ -158,6 +167,8 @@ input {
             letter-spacing: 0.02em;
             color: #49454f;
             margin: 16px 0;
+            overflow-wrap: anywhere;
+            word-break: break-word;
         }
 
         &-buttons {
@@ -350,4 +361,64 @@ input {
 
 
     }
+}
+
+@media (max-width: 768px) {
+  .nav {
+    height: auto;
+    gap: 12px;
+    padding: 16px;
+    flex-direction: row;
+
+    &__title {
+      width: 100%;
+      text-align: center;
+      font-size: 18px;
+    }
+
+    &__input {
+        width: 200px;
+    }
+  }
+
+  .notes {
+    &__top {
+      flex-direction: column;
+      align-items: stretch;
+      gap: 16px;
+        &-title {
+            text-align: center;
+            font-size: 20px;
+            display: none;
+        }
+    }
+
+    &__top-btn {
+      display: none;
+    }
+
+    &__list {
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    &__item-info.active {
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    &__item-buttons {
+        gap: 8px;
+        justify-content: flex-end;
+    }
+
+    &__item-button {
+      flex: 1 1 100%;
+    }
+  }
+
+  .add {
+    right: 15px;
+    bottom: 15px;
+  }
 }

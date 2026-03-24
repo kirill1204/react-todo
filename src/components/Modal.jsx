@@ -2,7 +2,7 @@ import React, { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { v4 } from "uuid"
 
-const Modal = ({ closeModal, addNoteOrChangeHandler, isEdit, currentNote, toggleModal }) => {
+const Modal = ({ closeModal, addNoteOrChangeHandler, isEdit, currentNote }) => {
     
     let [title, setTitle] = useState(currentNote?.title ?? '')
     let [text, setText] = useState(currentNote?.text ?? '')
@@ -13,7 +13,7 @@ const Modal = ({ closeModal, addNoteOrChangeHandler, isEdit, currentNote, toggle
         
         title = title.trim()
         text = text.trim()
-        if(title.length > 1 && text.length > 1) {
+        if(title.length > 0 && text.length > 0 && title.length < 61 && text.length < 61 ) {
             const note = {
                 id: currentNote ? currentNote?.id :  v4(),
                 title: title,

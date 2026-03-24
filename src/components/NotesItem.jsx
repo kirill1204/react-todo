@@ -7,7 +7,7 @@ import Modal from './Modal'
 
 const NotesItem = ({ note, toggle }) => {
     const { t } = useTranslation()
-    const { deleteNoteHandler, editNoteHandler, setIsDelete, setCurrentNote } = useContext(NotesContext)
+    const { editNoteHandler, setIsDelete, setCurrentNote } = useContext(NotesContext)
 
     return (
         <>

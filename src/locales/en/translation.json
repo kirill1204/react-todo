@@ -12,8 +12,7 @@
     "addNote"        : "Add note"  ,
     "cancel"         : "Cancel"    ,
     "search"         : "Search..." ,
-    "alert"          : "You need to enter at least 2 characters in each field",
-    "deleteNoteText" : "Are you sure you want to delete?",
-    "deleted"        : "Note deleted"
+    "alert"          : "Enter at least 1 character in each field, and no more than 60 characters.",
+    "deleteNoteText" : "Are you sure you want to delete?"
      
 }   
